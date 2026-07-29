@@ -54,21 +54,3 @@ AI Analysis 的 Job Output 會顯示 Model 的分析結果，方便比較不同�
 ```yaml
 ntfy_url: "https://ntfy.sh/<topic>"
 ```
-
-若 Workflow 已帶入 AI 分析摘要，且沒有另外設定 `ntfy_message`，
-ntfy 會直接使用該 AI 分析結果作為通知內容。
-
-## 驗證
-
-```bash
-./tests/verify_project.sh
-```
-
-## AI 結果通知
-
-Web Remediation Workflow 會接收完整的 AI Decision Event。若 ntfy Job Template
-沒有設定 `ntfy_message`，通知會自動使用 AI 產生的 `workflow_review_summary`。
-
-在 ntfy Job Output 搜尋 `Show ntfy AI message handoff status`，可確認實際使用的
-訊息來源與內容預覽。
-
